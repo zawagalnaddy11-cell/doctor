@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://doctor-17s.pages.dev/sitemap.xml
